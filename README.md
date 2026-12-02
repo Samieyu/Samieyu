@@ -327,17 +327,17 @@ Alongside software development, I am an alumnus of the **INSA Cyber Talent Summe
 
 <p>
   <a href="https://github.com/Samieyu">
-    <img src="https://github-stats-extended.vercel.app/api?username=Samieyu&show_icons=true&bg_color=0B1120&title_color=38BDF8&icon_color=0EA5E9&text_color=CBD5E1&border_color=1E293B" alt="Samieyu GitHub Stats" />
+    <img src="https://github-stats-extended.vercel.app/api?username=Samieyu&show_icons=true&include_all_commits=true&cache_seconds=1800&bg_color=0B1120&title_color=38BDF8&icon_color=0EA5E9&text_color=CBD5E1&border_color=1E293B" alt="Samieyu GitHub Stats" />
   </a>
   &nbsp;
   <a href="https://github.com/Samieyu?tab=repositories">
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Samieyu&layout=compact&bg_color=0B1120&title_color=38BDF8&text_color=CBD5E1&border_color=1E293B" alt="Samieyu Most Used Languages" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Samieyu&layout=compact&cache_seconds=1800&bg_color=0B1120&title_color=38BDF8&text_color=CBD5E1&border_color=1E293B" alt="Samieyu Most Used Languages" />
   </a>
 </p>
 
 <p>
   <a href="https://github.com/Samieyu">
-    <img src="https://streak-stats.demolab.com/?user=Samieyu&background=0B1120&border=1E293B&stroke=1E293B&ring=38BDF8&fire=0EA5E9&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B" alt="Samieyu Contribution Streak" />
+    <img src="https://streak-stats.demolab.com/?user=Samieyu&background=0B1120&border=1E293B&stroke=1E293B&ring=38BDF8&fire=0EA5E9&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&date_format=M%20j%5B%2C%20Y%5D" alt="Samieyu Contribution Streak" />
   </a>
 </p>
 
