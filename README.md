@@ -152,39 +152,6 @@ Alongside software development, I am an alumnus of the **INSA Cyber Talent Summe
 
 ---
 
-## Software Engineering &amp; Cybersecurity
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Software Engineering</h3>
-      <p><em>Demonstrated across academic, challenge, and production-grade builds:</em></p>
-      <ul>
-        <li><strong>Full-Stack Development:</strong> End-to-end TypeScript applications with React, Next.js, Vite, and responsive Tailwind CSS interfaces.</li>
-        <li><strong>REST API Design:</strong> Versioned HTTP APIs, input validation (<code>zod</code>, <code>class-validator</code>), rate limiting, and webhook signature verification.</li>
-        <li><strong>Backend Architecture:</strong> Modular NestJS services, layered Express controllers/services, SSE streams, Socket.IO gateways, and MQTT brokers.</li>
-        <li><strong>Database Design:</strong> Normalized relational schemas in PostgreSQL (Prisma &amp; raw <code>pg.Pool</code>), MySQL, MongoDB, and Cloud Firestore security rules.</li>
-        <li><strong>Mobile Development:</strong> Multi-package Android-first Flutter apps using Riverpod state management and shared component libraries.</li>
-        <li><strong>Scalable Application Development:</strong> Containerized multi-service deployments using Docker Compose, Nginx reverse proxies, and observability endpoints.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Cybersecurity</h3>
-      <p><em>Distinguishing hands-on lab foundations from active specialization tracks:</em></p>
-      <ul>
-        <li><strong>Network Security</strong> <em>(Foundations &amp; Labs)</em>: Traffic inspection, port/service enumeration (Nmap, Wireshark), and protocol analysis.</li>
-        <li><strong>Web Application Penetration Testing</strong> <em>(Hands-On Practice)</em>: Testing OWASP Top 10 vectors (SQLi, XSS, IDOR, auth flaws) with Burp Suite; engineering secure cookie/TOTP flows.</li>
-        <li><strong>Linux Security</strong> <em>(Hands-On)</em>: Kali Linux daily lab workflows, Bash automation, SSH/service hardening, and Docker socket-proxy isolation.</li>
-        <li><strong>Vulnerability Assessment</strong> <em>(Labs &amp; Tooling)</em>: Systematic target enumeration, findings logging, and defensive mitigation design.</li>
-        <li><strong>Ethical Hacking &amp; Red Teaming</strong> <em>(Active Learning)</em>: INSA Cyber Talent Summer Camp (5th Batch) foundation; progressing through HTB/THM external &amp; internal pentest paths.</li>
-        <li><strong>AI Security</strong> <em>(Active Exploration)</em>: Guardrails against secret/flag leakage, local IP redaction in LLM pipelines, and adversarial AI defense concepts.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
----
-
 ## GitHub Analytics Dashboard
 
 <div align="center">
